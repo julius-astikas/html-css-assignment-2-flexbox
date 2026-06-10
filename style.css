@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700&family=Lexend+Deca:wght@400&display=swap");
+
 /* Reset */
 * {
   box-sizing: border-box;
@@ -9,6 +11,8 @@
 body {
   background-color: hsl(0, 0%, 95%);
   min-height: 100vh;
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 15px;
 
   display: flex;
   justify-content: center;
@@ -55,6 +59,7 @@ body {
 }
 
 .card h2 {
+  font-family: "Big Shoulders Display", sans-serif;
   font-size: 32px;
   text-transform: uppercase;
   margin-bottom: 25px;
